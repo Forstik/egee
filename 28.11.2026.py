@@ -151,15 +151,15 @@
 #         total += 1
 # print(total)
 
-n = input().split()
-total = 0
-for i in range(len(n)):
-    k = input().split()
-    for i in range(len(k)):
-        if n != 0:
-            n[i] = n[:]
-
-print(n)
+# n = input().split()
+# total = 0
+# for i in range(len(n)):
+#     k = input().split()
+#     for i in range(len(k)):
+#         if n != 0:
+#             n[i] = n[:]
+#
+# print(n)
 
 
 

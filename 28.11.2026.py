@@ -124,12 +124,43 @@
 # Данные для ответа:
 # В ответе запишите значение, которое получится, если пользователь введёт 1 2 3, затем 0.
 # Каждое значение вводится с новой строки.
+# n = input().split()
+# for i in range(len(n)):
+#     n[i] = int(n[i])
+#
+# k = int(input()) % len(n)
+#
+# if n != 0:
+#     n = n[-k:] + n[:-k]
+# print(n)
+
+# n = input().split()
+# total = 0
+# for i in range(len(n)):
+#     n[i] = int(n[i])
+# n = n[-3:]
+# for i in range(len(n)):
+#     total += n[i]
+# print(total)
+
+# n = input().split()
+# total = 0
+# for i in range(len(n)):
+#     n[i] = int(n[i])
+#     if n[i] < 0:
+#         total += 1
+# print(total)
+
 n = input().split()
+total = 0
 for i in range(len(n)):
-    n[i] = int(n[i])
+    k = input().split()
+    for i in range(len(k)):
+        if n != 0:
+            n[i] = n[:]
 
-k = int(input()) % len(n)
-
-if n != 0:
-    n = n[-k:] + n[:-k]
 print(n)
+
+
+
+

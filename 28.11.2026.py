@@ -151,29 +151,16 @@
 #         total += 1
 # print(total)
 
-# n = input().split()
-# total = 0
-# for i in range(len(n)):
-#     k = input().split()
-#     for i in range(len(k)):
-#         if n != 0:
-#             n[i] = n[:]
-#
-# print(n)
+n = input().split()
+total = 0
+for i in range(len(n)):
+    k = input().split()
+    for i in range(len(k)):
+        if n != 0:
+            n[i] = n[:]
 
-# Введите строку целых чисел и число X.
-# Создайте список и добавьте X через append().
-# Ответ: длина результата.
-# Данные для ответа:
-# В ответе запишите значение, которое получится, если пользователь введёт 3 7 2 9 4, затем 8.
-# Каждое значение вводится с новой строки.
+print(n)
 
-# my_list = "2 4 6  8".split()
-# new_list = []
-# for i in my_list:
-#     new_list.append(int(i))
-# new_list = list(map(int,my_list))
-#
-# print(len(new_list))
+
 
 

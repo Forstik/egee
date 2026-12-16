@@ -67,11 +67,11 @@ s = {"key":"value","key2":"value2"} #mapping
 # Данные для ответа
 # В ответе запишите значение, которое получится, если пользователь введёт пустую строку, затем 3.
 # Каждое значение вводится с новой строки.
-s = input().split()
-rows = {}
-for elem in s:
-    row = int(elem[:-1])
-    rows.update({row: rows.get(row,0) + 1})
-num = int(input())
-print(rows[num])
+# s = input().split()
+# rows = {}
+# for elem in s:
+#     row = int(elem[:-1])
+#     rows.update({row: rows.get(row,0) + 1})
+# num = int(input())
+# print(rows[num])
 
